@@ -1,3 +1,8 @@
+# Alunos:
+#   - João Gabriel Ferreira Freire
+#   - Vinicius Araújo
+# Professor: Sergio Nathan
+
 ESTOQUE = {}
 
 def consulta(nome):
